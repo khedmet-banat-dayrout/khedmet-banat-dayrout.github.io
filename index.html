@@ -422,7 +422,7 @@
       border-color: var(--safe-border);
     }
 
-    /* قائمة مميزات كيب نوتس */
+    /* قائمة مميزات أدوات الإدارة */
     .feature-list {
       list-style: none;
       display: flex;
@@ -784,8 +784,8 @@
           <div class="card-icon">📝</div>
           <div class="card-body">
             <span class="card-step">القسم الثاني</span>
-            <div class="card-title">إدارة وتنظيم الخدمة (Keep Notes)</div>
-            <div class="card-desc">شرح مبسط لتطبيق Google Keep لتنظيم الافتقاد وأفكار الدروس والتذكير، وزر للفتح مباشرة.</div>
+            <div class="card-title">إدارة وتنظيم الخدمة (Keep &amp; Calendar)</div>
+            <div class="card-desc">شرح مبسط لتطبيقي Google Keep و Google Calendar لتنظيم الافتقاد ومواعيد الاجتماعات وأفكار الدروس والتذكير.</div>
           </div>
           <div class="card-arrow">❮</div>
         </button>
@@ -851,18 +851,22 @@
       <div id="visual-aids-list"></div>
     </section>
 
-    <!-- ================= 2. قسم إدارة وتنظيم الخدمة (Google Keep Notes) ================= -->
+    <!-- ================= 2. قسم إدارة وتنظيم الخدمة (Keep & Calendar) ================= -->
     <section id="view-admin" class="section-view">
       <div class="back-bar">
         <button class="btn-back" type="button" onclick="goHome()">↩ الرجوع إلى القائمة الرئيسية</button>
       </div>
 
       <div class="section-heading">
-        <h2>📝 إدارة وتنظيم الخدمة (Keep Notes)</h2>
-        <p>كشكول خدمة ذكي ومجاني 100% من جوجل؛ يحفظ كل افتقادك ومواعيدك وأفكارك على موبايلك ولا يضيع أبداً.</p>
+        <h2>📝 إدارة وتنظيم الخدمة (Keep &amp; Calendar)</h2>
+        <p>أداتان مجانيتان 100% من جوجل؛ لحفظ افتقادك وأفكارك، وترتيب مواعيد الاجتماعات والخدمة والتذكير بها.</p>
       </div>
 
+      <div class="group-title">📌 أولاً: نوتة الملاحظات والافتقاد</div>
       <div id="keep-notes-card"></div>
+
+      <div class="group-title">📅 ثانياً: تنظيم المواعيد وجدول الخدمة</div>
+      <div id="google-calendar-card"></div>
     </section>
 
     <!-- ================= 3. قسم الذكاء الاصطناعي بأمان ================= -->
@@ -962,6 +966,12 @@
           btnText: "افتح الموقع"
         },
         {
+          title: "المكتبة المسيحية (ChristianLib)",
+          desc: "مكتبة إلكترونية شاملة تضم آلاف الكتب المسيحية والروحية والكتابية والطقسية باللغة العربية للتحميل والقراءة.",
+          url: "https://www.christianlib.com/",
+          btnText: "افتح المكتبة"
+        },
+        {
           title: "مكتبة كنيسة مارجرجس",
           desc: "مواد ومقالات ومحتوى قبطي وروحي؛ راجعي لغة كل مادة.",
           url: "https://stgeorgesaman.com/libraries/books/",
@@ -1011,7 +1021,7 @@
         }
       ],
 
-      // 4. قسم إدارة وتنظيم الخدمة (Google Keep Notes)
+      // 4. قسم إدارة وتنظيم الخدمة (Google Keep Notes + Google Calendar)
       keepNotes: {
         badge: "✅ مجاني 100% من جوجل — بدون إعلانات",
         title: "تطبيق Google Keep Notes (كيب نوتس)",
@@ -1025,6 +1035,21 @@
         webUrl: "https://keep.google.com/",
         androidUrl: "https://play.google.com/store/apps/details?id=com.google.android.keep",
         iosUrl: "https://apps.apple.com/app/google-keep-notes-and-lists/id1029207872"
+      },
+
+      googleCalendar: {
+        badge: "📅 مجاني 100% من جوجل — أجندة وتنبيهات ذكية",
+        title: "تطبيق Google Calendar (تقويم جوجل)",
+        explain: "تخيّليه مثل «أجندة خدمة ذكية» على موبايلك؛ بتسجّلي عليها مواعيد الاجتماعات والرحلات وأيام التحضير والمناسبات الكنسية، وهي تفكّرك قبل كل ميعاد تلقائياً بدون ما تنسي.",
+        features: [
+          "<strong>🔁 جدولة الاجتماعات الثابتة:</strong> اكتبي ميعاد الاجتماع الأسبوعي مرة واحدة واختاري «تكرار أسبوعياً» عشان يفضل متسجل ومنظّم طول السنة.",
+          "<strong>⏰ تنبيهات قبل الميعاد:</strong> يبعتلك إشعار على الموبايل قبل الاجتماع أو ميعاد تجهيز الدرس بيوم أو بساعة عشان متتأخريش.",
+          "<strong>🤝 مشاركة جدول الخدمة مع الخادمات:</strong> تقدري تشاركي تقويم واحد مع خادمات المرحلة، فكل واحدة تشوف جدول الدروس والرحلات والنهضات محدّث فوراً.",
+          "<strong>🎂 تذكير أعياد الميلاد والمناسبات:</strong> سجّلي أعياد ميلاد المخدومات والأصوام والمناسبات الكنسية مرة واحدة وهيترن تفكّرك كل سنة."
+        ],
+        webUrl: "https://calendar.google.com/",
+        androidUrl: "https://play.google.com/store/apps/details?id=com.google.android.calendar",
+        iosUrl: "https://apps.apple.com/app/google-calendar-get-organized/id909319292"
       },
 
       // 5. أدوات الذكاء الاصطناعي المجانية مع شرح مبسط للأدوات غير المشهورة
@@ -1293,6 +1318,27 @@
       `).join("");
     }
 
+    function renderAdminToolCard(tool, explainTitle, mainBtnLabel) {
+      return `
+        <div class="item-card highlight-card">
+          <span class="tip-badge safe-badge">${tool.badge}</span>
+          <h3>${tool.title}</h3>
+          <div class="tool-explain"><strong>${explainTitle}</strong><br/>${tool.explain}</div>
+          <p style="font-weight: 800; color: var(--burgundy); margin-bottom: 6px;">إزاي هيساعدك في إدارة الخدمة؟</p>
+          <ul class="feature-list">
+            ${tool.features.map(f => `<li>${f}</li>`).join("")}
+          </ul>
+          <div class="btn-row" style="margin-bottom: 10px;">
+            <a class="btn-primary" href="${tool.webUrl}" target="_blank" rel="noopener" style="width: 100%;">${mainBtnLabel}</a>
+          </div>
+          <div class="btn-row">
+            <a class="btn-gold" href="${tool.androidUrl}" target="_blank" rel="noopener">📲 تحميل / فتح للأندرويد</a>
+            <a class="btn-outline" href="${tool.iosUrl}" target="_blank" rel="noopener">🍎 تحميل / فتح للآيفون</a>
+          </div>
+        </div>
+      `;
+    }
+
     function renderPromptSections() {
       const container = document.getElementById("prompt-sections-container");
       container.innerHTML = SITE_DATA.promptSections.map((sec, secIdx) => `
@@ -1358,26 +1404,17 @@
         </div>
       `).join("");
 
-      // 2. قسم إدارة وتنظيم الخدمة (Keep Notes)
-      const kn = SITE_DATA.keepNotes;
-      document.getElementById("keep-notes-card").innerHTML = `
-        <div class="item-card highlight-card">
-          <span class="tip-badge safe-badge">${kn.badge}</span>
-          <h3>${kn.title}</h3>
-          <div class="tool-explain"><strong>💡 يعني إيه Keep Notes؟</strong><br/>${kn.explain}</div>
-          <p style="font-weight: 800; color: var(--burgundy); margin-bottom: 6px;">إزاي هيساعدك في إدارة الخدمة؟</p>
-          <ul class="feature-list">
-            ${kn.features.map(f => `<li>${f}</li>`).join("")}
-          </ul>
-          <div class="btn-row" style="margin-bottom: 10px;">
-            <a class="btn-primary" href="${kn.webUrl}" target="_blank" rel="noopener" style="width: 100%;">📝 افتحي Keep Notes الآن بضغطة واحدة</a>
-          </div>
-          <div class="btn-row">
-            <a class="btn-gold" href="${kn.androidUrl}" target="_blank" rel="noopener">📲 تحميل / فتح للأندرويد</a>
-            <a class="btn-outline" href="${kn.iosUrl}" target="_blank" rel="noopener">🍎 تحميل / فتح للآيفون</a>
-          </div>
-        </div>
-      `;
+      // 2. قسم إدارة وتنظيم الخدمة (Keep Notes + Google Calendar)
+      document.getElementById("keep-notes-card").innerHTML = renderAdminToolCard(
+        SITE_DATA.keepNotes,
+        "💡 يعني إيه Keep Notes؟",
+        "📝 افتحي Keep Notes الآن بضغطة واحدة"
+      );
+      document.getElementById("google-calendar-card").innerHTML = renderAdminToolCard(
+        SITE_DATA.googleCalendar,
+        "💡 يعني إيه Google Calendar؟",
+        "📅 افتحي Google Calendar الآن بضغطة واحدة"
+      );
 
       // 3. أدوات الذكاء الاصطناعي المجانية + أقسام البرومبتات
       document.getElementById("ai-chat-tools").innerHTML = renderToolCards(SITE_DATA.aiChatTools);
