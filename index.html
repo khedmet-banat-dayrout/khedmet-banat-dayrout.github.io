@@ -774,8 +774,8 @@
           <div class="card-icon">📚</div>
           <div class="card-body">
             <span class="card-step">القسم الأول</span>
-            <div class="card-title">المصادر ووسائل الإيضاح وبوتات تليجرام</div>
-            <div class="card-desc">مواقع موثوقة للقراءة والاطلاع، بوتات تليجرام للصلوات والكتاب المقدس، وأكبر قنوات وسائل الإيضاح.</div>
+            <div class="card-title">المصادر ووسائل الإيضاح والترانيم</div>
+            <div class="card-desc">مواقع موثوقة للقراءة والاطلاع، بوتات تليجرام للصلوات والكتاب المقدس، قنوات وسائل الإيضاح، ومكتبة للترانيم.</div>
           </div>
           <div class="card-arrow">❮</div>
         </button>
@@ -827,14 +827,14 @@
       </div>
     </section>
 
-    <!-- ================= 1. قسم المصادر وبوتات تليجرام ووسائل الإيضاح ================= -->
+    <!-- ================= 1. قسم المصادر وبوتات تليجرام ووسائل الإيضاح والترانيم ================= -->
     <section id="view-sources" class="section-view">
       <div class="back-bar">
         <button class="btn-back" type="button" onclick="goHome()">↩ الرجوع إلى القائمة الرئيسية</button>
       </div>
 
       <div class="section-heading">
-        <h2>📚 المصادر ووسائل الإيضاح وبوتات تليجرام</h2>
+        <h2>📚 المصادر ووسائل الإيضاح والترانيم</h2>
         <p>مكتبة أرثوذكسية موثوقة في جيبك؛ اضغط على أي زر للفتح مباشرة.</p>
       </div>
 
@@ -849,6 +849,10 @@
       <div class="group-title">🎨 ثالثاً: وسائل الإيضاح</div>
       <p class="group-subtitle">قنوات تليجرام شاملة للوسائل والمناهج والأفكار المحدثة باستمرار</p>
       <div id="visual-aids-list"></div>
+
+      <div class="group-title">🎵 رابعاً: الترانيم والتسابيح</div>
+      <p class="group-subtitle">مكتبة ترانيم بالكلمات والاستماع لتجهيز فقرات الترانيم في الاجتماع</p>
+      <div id="hymns-list"></div>
     </section>
 
     <!-- ================= 2. قسم إدارة وتنظيم الخدمة (Keep & Calendar) ================= -->
@@ -1021,7 +1025,18 @@
         }
       ],
 
-      // 4. قسم إدارة وتنظيم الخدمة (Google Keep Notes + Google Calendar)
+      // 4. رابعاً: الترانيم والتسابيح
+      hymnsSources: [
+        {
+          badge: "مكتبة ترانيم — كلمات واستماع",
+          title: "موقع تسبيحنا (Tasbe7na)",
+          desc: "مكتبة شاملة للترانيم الروحية؛ يمكنكِ البحث عن أي ترنيمة بالكلمات أو الاستماع إليها وتجهيز فقرة الترانيم للاجتماع بسهولة.",
+          url: "https://tasbe7na.com/",
+          btnText: "افتح موقع الترانيم"
+        }
+      ],
+
+      // 5. قسم إدارة وتنظيم الخدمة (Google Keep Notes + Google Calendar)
       keepNotes: {
         badge: "✅ مجاني 100% من جوجل — بدون إعلانات",
         title: "تطبيق Google Keep Notes (كيب نوتس)",
@@ -1052,7 +1067,7 @@
         iosUrl: "https://apps.apple.com/app/google-calendar-get-organized/id909319292"
       },
 
-      // 5. أدوات الذكاء الاصطناعي المجانية مع شرح مبسط للأدوات غير المشهورة
+      // 6. أدوات الذكاء الاصطناعي المجانية مع شرح مبسط للأدوات غير المشهورة
       aiChatTools: [
         {
           badge: "أشهر أداة — مجاني",
@@ -1135,7 +1150,7 @@
         }
       ],
 
-      // 6. أقسام البرومبتات (مقسمة بالظبط على الـ 6 خطوات بتاعة الندوة + قسم إضافي للخدمة)
+      // 7. أقسام البرومبتات (مقسمة بالظبط على الـ 6 خطوات بتاعة الندوة + قسم إضافي للخدمة)
       promptSections: [
         {
           step: "1",
@@ -1285,7 +1300,7 @@
         }
       ],
 
-      // 7. روابط أرشيف التحضير والوسائل (جاهزة ومربوطة بلينكاتكم)
+      // 8. روابط أرشيف التحضير والوسائل (جاهزة ومربوطة بلينكاتكم)
       archive: {
         uploadTitle: "📤 شاركي تحضيرك أو وسيلتك مع إخوتك الخادمات",
         uploadDesc: "اضغطي هنا لرفع صورة تحضيرك أو ملف الوسيلة في 3 خطوات بسيطة (ستُراجع وتُحفظ في أرشيف الخدمة باسمك).",
@@ -1400,6 +1415,18 @@
           <div class="tool-explain">${item.explain}</div>
           <div class="btn-row">
             <a class="btn-gold" href="${item.url}" target="_blank" rel="noopener">✈️ ${item.btnText}</a>
+          </div>
+        </div>
+      `).join("");
+
+      // رابعاً: الترانيم والتسابيح
+      document.getElementById("hymns-list").innerHTML = SITE_DATA.hymnsSources.map(item => `
+        <div class="item-card highlight-card">
+          <span class="tip-badge">${item.badge}</span>
+          <h3>${item.title}</h3>
+          <p>${item.desc}</p>
+          <div class="btn-row">
+            <a class="btn-primary" href="${item.url}" target="_blank" rel="noopener">🎵 ${item.btnText}</a>
           </div>
         </div>
       `).join("");
