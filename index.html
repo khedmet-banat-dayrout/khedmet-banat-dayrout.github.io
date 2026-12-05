@@ -34,13 +34,9 @@
       --text-main: #2A1F1D;      /* نص غامق واضح جداً */
       --text-muted: #5F4F49;     /* نص فرعي هادي */
 
-      /* ألوان الإرشاد الآمن للذكاء الاصطناعي */
       --safe-bg: #EEF7F1;
       --safe-border: #B7DFC5;
       --safe-text: #1B5E3A;
-      --warn-bg: #FDF1F1;
-      --warn-border: #ECC0C0;
-      --warn-text: #8C1D24;
 
       --base-font: 18px;         /* حجم خط مريح للكبار */
       --radius: 16px;
@@ -500,203 +496,6 @@
       background: #EFE2CA;
     }
 
-    /* ================= بوكسات الأمان للذكاء الاصطناعي ================= */
-    .rules-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-
-    .rule-box {
-      border-radius: var(--radius);
-      padding: 16px;
-      border: 1.5px solid;
-    }
-
-    .rule-safe {
-      background: var(--safe-bg);
-      border-color: var(--safe-border);
-      color: var(--safe-text);
-    }
-
-    .rule-warn {
-      background: var(--warn-bg);
-      border-color: var(--warn-border);
-      color: var(--warn-text);
-    }
-
-    .rule-box h3 {
-      font-size: 1.02rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .rule-box ul {
-      padding-right: 20px;
-      font-size: 0.92rem;
-    }
-
-    .rule-box li {
-      margin-bottom: 4px;
-    }
-
-    /* ================= أقسام البرومبتات (Accordion سهل للكبار) ================= */
-    .prompt-accordion {
-      background: var(--card-bg);
-      border: 1.5px solid var(--border-warm);
-      border-radius: var(--radius);
-      margin-bottom: 14px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .prompt-accordion[open] {
-      border-color: var(--gold);
-    }
-
-    .prompt-accordion summary {
-      list-style: none;
-      cursor: pointer;
-      padding: 15px 16px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: #FFFFFF;
-      transition: background 0.15s ease;
-    }
-
-    .prompt-accordion summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .prompt-accordion[open] summary {
-      background: var(--gold-soft);
-      border-bottom: 1.5px solid var(--border-warm);
-    }
-
-    .acc-num {
-      flex-shrink: 0;
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: var(--burgundy);
-      color: #FFFDF9;
-      font-weight: 800;
-      font-size: 0.98rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .acc-header-text {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .acc-title {
-      font-size: 1.02rem;
-      font-weight: 800;
-      color: var(--burgundy);
-      line-height: 1.45;
-    }
-
-    .acc-meta {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .acc-toggle {
-      flex-shrink: 0;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--burgundy);
-      background: #F6E6E9;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-
-    .prompt-accordion[open] .acc-toggle {
-      background: var(--burgundy);
-      color: #FFFDF9;
-    }
-
-    .acc-body {
-      padding: 15px;
-      background: #FFFDF9;
-    }
-
-    .prompt-inner-card {
-      background: #FFFFFF;
-      border: 1.5px solid var(--border-warm);
-      border-radius: 14px;
-      padding: 15px;
-      margin-bottom: 14px;
-    }
-
-    .prompt-inner-card:last-child {
-      margin-bottom: 0;
-    }
-
-    .prompt-inner-card h4 {
-      font-size: 1rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 4px;
-    }
-
-    .prompt-inner-card p {
-      font-size: 0.89rem;
-      color: var(--text-muted);
-      margin-bottom: 10px;
-    }
-
-    /* نص البرومبت وزرار النسخ */
-    .prompt-text {
-      background: var(--cream-bg);
-      border: 1px dashed var(--gold);
-      border-radius: 12px;
-      padding: 13px;
-      font-size: 0.92rem;
-      color: var(--text-main);
-      margin-bottom: 12px;
-      white-space: pre-line;
-      word-wrap: break-word;
-    }
-
-    .btn-copy {
-      width: 100%;
-      background: var(--burgundy);
-      color: #FFFDF9;
-      border: none;
-      border-radius: 12px;
-      padding: 12px 16px;
-      font-family: inherit;
-      font-size: 0.96rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background 0.2s ease;
-    }
-
-    .btn-copy.copied {
-      background: var(--safe-text);
-    }
-
-    /* شريط خطوات بسيطة */
-    .steps-strip {
-      background: var(--card-bg);
-      border: 1.5px solid var(--border-warm);
-      border-radius: var(--radius);
-      padding: 14px 16px;
-      margin-bottom: 16px;
-      font-size: 0.92rem;
-    }
-
-    .steps-strip strong {
-      color: var(--burgundy);
-    }
-
     /* الفوتر وختم اللوجو */
     .guide-footer {
       margin-top: 26px;
@@ -727,9 +526,6 @@
     }
 
     @media (min-width: 600px) {
-      .rules-grid {
-        grid-template-columns: 1fr 1fr;
-      }
       .logo-medallion img {
         width: 165px;
       }
@@ -763,7 +559,7 @@
 
   <main class="container">
 
-    <!-- ================= الشاشة الرئيسية (الباب الواحد — 4 أقسام) ================= -->
+    <!-- ================= الشاشة الرئيسية (أول قسمين فقط) ================= -->
     <section id="view-home" class="section-view active">
       <div class="welcome-note">
         <strong>أهلاً بكم يا أحبائنا الخدام:</strong> التكنولوجيا ليست بديلاً عن خبرتكم ومحبتكم، بل هي أداة بسيطة توفر وقتكم وتحفظ تعب سنين خدمتكم للأجيال القادمة. اختاروا القسم المطلوب بضغطة واحدة:
@@ -786,26 +582,6 @@
             <span class="card-step">القسم الثاني</span>
             <div class="card-title">إدارة وتنظيم الخدمة (Keep &amp; Calendar)</div>
             <div class="card-desc">شرح مبسط لتطبيقي Google Keep و Google Calendar لتنظيم الافتقاد ومواعيد الاجتماعات وأفكار الدروس والتذكير.</div>
-          </div>
-          <div class="card-arrow">❮</div>
-        </button>
-
-        <button class="menu-card" type="button" onclick="openSection('view-ai')">
-          <div class="card-icon">✨</div>
-          <div class="card-body">
-            <span class="card-step">القسم الثالث</span>
-            <div class="card-title">الذكاء الاصطناعي في الخدمة بأمان</div>
-            <div class="card-desc">أدوات مجانية مشروحة ببساطة، وأوامر جاهزة للنسخ مقسمة لـ 6 خطوات لتحضير الدرس من الفكرة إلى التطبيق.</div>
-          </div>
-          <div class="card-arrow">❮</div>
-        </button>
-
-        <button class="menu-card" type="button" onclick="openSection('view-archive')">
-          <div class="card-icon">🗂️</div>
-          <div class="card-body">
-            <span class="card-step">القسم الرابع</span>
-            <div class="card-title">أرشيف التحضير والوسائل</div>
-            <div class="card-desc">ارفع تحضيرك أو وسيلتك لحفظها ومشاركتها، وتصفح تحضيرات إخوتك الخدام.</div>
           </div>
           <div class="card-arrow">❮</div>
         </button>
@@ -873,86 +649,11 @@
       <div id="google-calendar-card"></div>
     </section>
 
-    <!-- ================= 3. قسم الذكاء الاصطناعي بأمان ================= -->
-    <section id="view-ai" class="section-view">
-      <div class="back-bar">
-        <button class="btn-back" type="button" onclick="goHome()">↩ الرجوع إلى القائمة الرئيسية</button>
-      </div>
-
-      <div class="section-heading">
-        <h2>✨ كيف أستخدم الذكاء الاصطناعي في تحضير درس؟</h2>
-        <p>من الفكرة إلى نشاط قابل للتطبيق — بأدوات مجانية وبأمان تام بدون المساس بمصادرنا الأرثوذكسية.</p>
-      </div>
-
-      <!-- قاعدة الصح والغلط (أخضر وأحمر) -->
-      <div class="rules-grid">
-        <div class="rule-box rule-safe">
-          <h3>✅ نستعين به بأمان في:</h3>
-          <ul>
-            <li>اقتراح موضوعات وأهداف ومقدمات شيّقة.</li>
-            <li>تحويل فكرة الدرس لقصة أو موقف حياتي.</li>
-            <li>ابتكار ألعاب جماعية وأنشطة وأسئلة نقاش.</li>
-            <li>وسائل إيضاح، صور، مخطط عرض، وفيديوهات.</li>
-          </ul>
-        </div>
-        <div class="rule-box rule-warn">
-          <h3>⛔ لا نعتمد عليه كمصدر في:</h3>
-          <ul>
-            <li>تفسير الكتاب المقدس أو العقيدة.</li>
-            <li>المعلومات الطقسية أو التاريخ الكنسي.</li>
-            <li>كتابة أسماء أو أسرار شخصية لمخدومات.</li>
-            <li><strong>للمعلومة الدينية:</strong> نرجع لقسم المصادر الأرثوذكسية فقط.</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- أدوات الذكاء الاصطناعي المجانية مع شرح الأدوات غير المشهورة -->
-      <div class="group-title">💬 أولاً: أدوات مجانية للأفكار والكتابة وتنظيم الدرس</div>
-      <p class="group-subtitle">كلها مجانية وتفهم اللغة العربية بسهولة</p>
-      <div id="ai-chat-tools"></div>
-
-      <div class="group-title">🎧 ثانياً: أأمن أداة لمذاكرة تحضيرك من ملفك فقط</div>
-      <p class="group-subtitle">تلتزم 100% بالكتاب أو الملف الأرثوذكسي اللي هترفعيه لها</p>
-      <div id="ai-study-tools"></div>
-
-      <div class="group-title">🎨 ثالثاً: أدوات مجانية للصور ومخططات العرض والفيديوهات</div>
-      <p class="group-subtitle">مشروح أمام كل أداة وظيفتها ببساطة عشان مفيش لخبطة</p>
-      <div id="ai-media-tools"></div>
-
-      <!-- مكتبة الأوامر (البرومبتات) مقسمة حسب الـ 6 خطوات -->
-      <div class="group-title">📋 رابعاً: أوامر جاهزة للنسخ (مقسمة حسب خطوات تحضير الدرس)</div>
-      <div class="steps-strip">
-        <strong>طريقة الاستخدام في 3 خطوات فقط:</strong><br />
-        1️⃣ اضغطي على الخطوة اللي محتاجاها من تحت عشان تفتح ⬅️ 2️⃣ اضغطي <strong>«انسخ هذا الأمر»</strong> ⬅️ 3️⃣ افتحي الأداة المناسبة واعملي <strong>لصق (Paste)</strong> وعدّلي الكلام اللي بين القوسين <code>[ ]</code>.
-      </div>
-
-      <div id="prompt-sections-container"></div>
-    </section>
-
-    <!-- ================= 4. قسم أرشيف التحضير والوسائل ================= -->
-    <section id="view-archive" class="section-view">
-      <div class="back-bar">
-        <button class="btn-back" type="button" onclick="goHome()">↩ الرجوع إلى القائمة الرئيسية</button>
-      </div>
-
-      <div class="section-heading">
-        <h2>🗂️ أرشيف التحضير والوسائل</h2>
-        <p>تعب سنين خدمتك وزنة غالية تفيد إخوتك الخدام والخدام الجدد.</p>
-      </div>
-
-      <div class="welcome-note">
-        <strong>ملاحظة تطمّنك:</strong> ليس شرطاً أن يكون تحضيرك مكتوباً على الكمبيوتر! يمكنك تصوير ورقة التحضير بخط اليد بكاميرا موبايلك العادية، ورفعها من الزر الأول مباشرة.
-      </div>
-
-      <div id="archive-actions"></div>
-    </section>
-
   </main>
 
   <script>
     /* =====================================================================
-       منطقة البيانات — عدّلي اللينكات أو زوّدي برومبتات هنا فقط بسهولة
-       (مستقبلاً نقدر نجيب الجزء ده أوتوماتيك من Google Sheet من غير تغيير التصميم)
+       منطقة البيانات — نسخة أول قسمين فقط
        ===================================================================== */
     const SITE_DATA = {
       // 1. مواقع للقراءة والاطلاع (المصادر المعتمدة)
@@ -1065,274 +766,12 @@
         webUrl: "https://calendar.google.com/",
         androidUrl: "https://play.google.com/store/apps/details?id=com.google.android.calendar",
         iosUrl: "https://apps.apple.com/app/google-calendar-get-organized/id909319292"
-      },
-
-      // 6. أدوات الذكاء الاصطناعي المجانية مع شرح مبسط للأدوات غير المشهورة
-      aiChatTools: [
-        {
-          badge: "أشهر أداة — مجاني",
-          title: "ChatGPT (شات جي بي تي)",
-          desc: "مساعد كتابة وأفكار شامل؛ ممتاز لاقتراح الألعاب والأنشطة وأسئلة المسابقات ومخطط الدرس.",
-          url: "https://chatgpt.com/",
-          btnText: "افتح ChatGPT",
-          btnStyle: "btn-primary"
-        },
-        {
-          badge: "من جوجل — مجاني + رسم صور",
-          title: "Gemini (جيميني)",
-          desc: "مساعد جوجل الذكي؛ يفتح مباشرة بحساب جوجل الموجود على موبايلك، ويفهم العربي بسهولة وداخله أداة رسم الصور.",
-          url: "https://gemini.google.com/",
-          btnText: "افتح Gemini",
-          btnStyle: "btn-primary"
-        },
-        {
-          badge: "أداة كتابة عربية راقية — مجاني",
-          title: "Claude (كلود)",
-          explain: "مساعد شات مثل ChatGPT تماماً، لكنه يتميز بأسلوب عربي هادئ ومنظم وإنساني جداً — ممتاز جداً في كتابة القصص الحياتية والمقدمات الشيّقة ورسائل الافتقاد بدون كلام آلي جامد.",
-          url: "https://claude.ai/",
-          btnText: "افتح Claude",
-          btnStyle: "btn-primary"
-        }
-      ],
-
-      aiStudyTools: [
-        {
-          badge: "✅ الأكثر أماناً للخدمة — من جوجل مجاناً",
-          title: "NotebookLM (نوت بوك إل إم)",
-          explain: "تخيّليه مثل «كراسة ذكية مقفولة على كتبك فقط»: ترفعين له ملف تحضيرك أو كتاب أرثوذكسي (PDF أو نص)، فيلخصه ويجاوب أسئلتك من هذا الملف فقط بدون أي تأليف من الإنترنت، وكمان يقدر يحوّل الدرس إلى «حلقة صوتية / بودكاست» بالعربي تسمعيها في أي وقت!",
-          url: "https://notebooklm.google.com/",
-          btnText: "افتح NotebookLM",
-          btnStyle: "btn-gold",
-          highlight: true
-        }
-      ],
-
-      aiMediaTools: [
-        {
-          badge: "تصميم صور مجاني (داخل Gemini)",
-          title: "نانو بانانا (Nano Banana) — رسم الصور",
-          explain: "هي ميزة تصميم الصور الموجودة مجاناً داخل Gemini (لا تحتاج تحميل تطبيق منفصل!). تفتحي Gemini وتكتبي له وصف الصورة بالعربي فيرسم لك وسيلة إيضاح واضحة وجميلة في ثوانٍ.",
-          url: "https://gemini.google.com/",
-          btnText: "افتح نانو بانانا (داخل Gemini)",
-          btnStyle: "btn-gold"
-        },
-        {
-          badge: "مخططات عرض (باوربوينت) في دقيقة — مجاني",
-          title: "Gamma (جاما) — عمل عروض الدروس تلقائياً",
-          explain: "موقع ذكي مجاني يحوّل نقاط درسك المكتوبة إلى شرائح عرض (باوربوينت) منسقة وجاهزة للعرض على الداتا شو بضغطة واحدة، بدون ما تتعبي في تنسيق الألوان والخطوط.",
-          url: "https://gamma.app/",
-          btnText: "افتح Gamma",
-          btnStyle: "btn-outline"
-        },
-        {
-          badge: "بوسترات وكروت وفيديوهات — مجاني",
-          title: "Canva (كانفا)",
-          desc: "أسهل موقع وتطبيق لتصميم بوسترات الاجتماع، كروت الآيات، وشرائح الدروس بقوالب عربية جاهزة.",
-          url: "https://www.canva.com/",
-          btnText: "افتح Canva",
-          btnStyle: "btn-outline"
-        },
-        {
-          badge: "فيديو متحرك بالذكاء الاصطناعي — رصيد مجاني يومي",
-          title: "Hailuo AI (هيلو للفيديوهات القصيرة)",
-          explain: "موقع يحوّل وصف مشهد مكتوب (أو صورة ثابتة) إلى مقطع فيديو قصير متحرك بجودة عالية عشان تبدئي بيه الدرس وتشدي انتباه البنات — يعطيكِ رصيداً مجانياً كل يوم.",
-          url: "https://hailuoai.video/",
-          btnText: "افتح Hailuo AI",
-          btnStyle: "btn-outline"
-        },
-        {
-          badge: "مونتاج سهل — مجاني",
-          title: "CapCut (كاب كات)",
-          desc: "أسهل برنامج مجاني لتجميع صور الدرس أو المقاطع القصيرة مع صوتك أو ترنيمة وإضافة الكلام على الشاشة.",
-          url: "https://www.capcut.com/",
-          btnText: "افتح CapCut",
-          btnStyle: "btn-outline"
-        }
-      ],
-
-      // 7. أقسام البرومبتات (مقسمة بالظبط على الـ 6 خطوات بتاعة الندوة + قسم إضافي للخدمة)
-      promptSections: [
-        {
-          step: "1",
-          title: "اقتراح موضوعات وأهداف تناسب المرحلة العمرية",
-          subtitle: "أوامر تساعدك في اختيار أفكار دروس وأهداف واضحة لبنات إعدادي وثانوي",
-          openByDefault: true,
-          prompts: [
-            {
-              badge: "يُستخدم في ChatGPT أو Claude أو Gemini",
-              title: "اقتراح موضوعات دروس تلمس واقع البنات",
-              desc: "لما تحبي تختاري موضوعات لسلسلة اجتماعات أو شهر جديد تناسب سنهم وتحدياتهم.",
-              text: "اقترح لي 6 موضوعات دروس كنسية تربوية وروحية تلمس الحياة اليومية والتحديات النفسية والاجتماعية لبنات مرحلة [اكتبي: إعدادي أو ثانوي] (مثل الصداقة، الثقة بالنفس، استخدام السوشيال ميديا، أو تنظيم الوقت)، مع كتابة عنوان جذّاب وقريب من سنّهن لكل موضوع، وهدف عملي واحد لكل درس. (بدون كتابة تفاسير كتابية؛ سأقوم أنا بتحضير الجزء الروحي من المصادر الأرثوذكسية)."
-            },
-            {
-              badge: "يُستخدم في ChatGPT أو Claude أو Gemini",
-              title: "صياغة أهداف واضحة لدرس أنا اخترت موضوعه",
-              desc: "يحوّل عنوان درسك إلى 3 أهداف محددة (معرفي – وجداني – سلوكي) يسهل قياسها آخر الاجتماع.",
-              text: "أقوم بتحضير درس لبنات مرحلة [اكتبي: إعدادي أو ثانوي] بعنوان: [اكتبي عنوان الدرس هنا]. ساعدني في صياغة 3 أهداف واضحة وبسيطة للدرس: (1) هدف معرفي (ماذا سيفهمن؟)، (2) هدف وجداني (بماذا سيشعرن؟)، (3) هدف سلوكي عملي يطبقنه خلال الأسبوع."
-            }
-          ]
-        },
-        {
-          step: "2",
-          title: "صياغة مقدمة مشوّقة وشرح مبسّط للفكرة",
-          subtitle: "أوامر لشد انتباه البنات في أول 3 دقائق وتبسيط الأفكار الصعبة من تحضيرك",
-          prompts: [
-            {
-              badge: "يُستخدم في Claude أو ChatGPT أو Gemini",
-              title: "ابتكار مقدمة مشوّقة تكسر الجليد في بداية الدرس",
-              desc: "يدّيكي 3 أفكار مختلفة لبداية الدرس (سؤال مفاجئ، تجربة بسيطة، أو لغز) بدل البداية التقليدية.",
-              text: "أريد 3 أفكار مختلفة لمقدمة قصيرة ومشوّقة (مدتها دقيقتان فقط) أبدأ بها درساً عن [اكتبي فكرة الدرس هنا] لبنات مرحلة [اكتبي: إعدادي أو ثانوي]، بحيث تشد انتباههن فوراً وتجعلهن يشاركن في الكلام، بدون أن تكون تقليدية أو مملة."
-            },
-            {
-              badge: "آمن 100% — يلتزم بنص تحضيرك فقط",
-              title: "تبسيط شرح فكرة من تحضيري بلغة قريبة من سن البنات",
-              desc: "تبعتيله الفقرة اللي حضرتيها من الكتاب الأرثوذكسي فيبسط أسلوبها للبنات من غير ما يغيّر المعنى.",
-              text: "سأرسل لك الآن فقرة من تحضير درس كنسي أرثوذكسي. التزم بالمعلومات الموجودة في النص فقط ولا تضف أي معلومات دينية من عندك، وأعِد صياغتها بأسلوب مبسّط وسلس وقريب من لغة بنات مرحلة [اكتبي: إعدادي أو ثانوي] في نقاط قصيرة سهلة الشرح. النص هو: [انسخي فقرة التحضير هنا]"
-            }
-          ]
-        },
-        {
-          step: "3",
-          title: "تحويل الموضوع إلى قصة أو موقف حياتي",
-          subtitle: "عشان الدرس ميكونش نظري، يتحول لموقف من المدرسة أو البيت أو الصحاب",
-          prompts: [
-            {
-              badge: "ممتاز جداً على Claude أو ChatGPT",
-              title: "كتابة قصة واقعية قصيرة تناسب سن البنات",
-              desc: "تحوّل القيمة الروحية للدرس إلى قصة حقيقية قريبة من يوميات بنات إعدادي وثانوي.",
-              text: "حوّل القيمة التالية: [اكتبي الفكرة مثل: عدم الانسياق وراء ضغط الأصدقاء / التسامح] إلى قصة واقعية قصيرة ودافئة (مدة قراءتها 3 دقائق) تدور أحداثها في المدرسة أو البيت أو بين الأصدقاء وتناسب بنات مرحلة [اكتبي: إعدادي أو ثانوي] في مجتمعنا المصري، بأسلوب مشوّق وغير وعظي مباشر، تنتهي بسؤال مفتوح للنقاش."
-            },
-            {
-              badge: "يُستخدم في ChatGPT أو Claude أو Gemini",
-              title: "موقف حياتي (لو كنتِ مكانها تعملي إيه؟)",
-              desc: "يعمل لك 3 مواقف قصيرة حقيقية تعرضيها على البنات وتسمعي ردود أفعالهم قبل الشرح.",
-              text: "اكتب لي 3 مواقف حياتية قصيرة وواقعية بعنوان «لو كنتِ مكانها تعملي إيه؟» تناسب بنات مرحلة [اكتبي: إعدادي أو ثانوي] وتدور حول موضوع: [اكتبي موضوع الدرس هنا]، بحيث يعرض كل موقف حيرة حقيقية تواجهها البنات في هذا السن، لنناقشها معاً داخل الاجتماع."
-            }
-          ]
-        },
-        {
-          step: "4",
-          title: "اقتراح لعبة جماعية أو نشاط فني",
-          subtitle: "ألعاب وأنشطة عملية محترمة تناسب سن إعدادي وثانوي (مش طفولية)",
-          prompts: [
-            {
-              badge: "يُستخدم في ChatGPT أو Gemini",
-              title: "اقتراح لعبة جماعية حركية أو ذهنية مرتبطة بالدرس",
-              desc: "يدّيكي لعبة بإمكانيات بسيطة متاحة في القاعة وتربط الفكرة باللعب.",
-              text: "اقترح لي فكرتين للعبة جماعية ممتعة ومناسبة لبنات مرحلة [اكتبي: إعدادي أو ثانوي] (غير طفولية)، مدتها من 5 إلى 10 دقائق داخل قاعة الاجتماع، بأدوات بسيطة جداً (أوراق وأقلام فقط)، وتربط اللعب بفكرة درس عن: [اكتبي فكرة الدرس هنا]، مع شرح خطوات اللعبة بوضوح والرسالة اللي نربط بيها بعد اللعب."
-            },
-            {
-              badge: "يُستخدم في ChatGPT أو Gemini",
-              title: "فكرة نشاط فني أو ورشة عمل تفاعلية",
-              desc: "لعمل نشاط يدوي أو فني بسيط البنات يشاركوا فيه وياخدوا منه تذكار للدرس.",
-              text: "اقترح لي فكرتين لنشاط فني أو ورشة عمل بسيطة ومبتكرة تناسب بنات مرحلة [اكتبي: إعدادي أو ثانوي] للتطبيق على درس عن: [اكتبي موضوع الدرس هنا]، بخامات غير مكلفة ومتوفرة بسهولة، مع ذكر الأدوات المطلوبة وخطوات التنفيذ في 10 دقائق."
-            }
-          ]
-        },
-        {
-          step: "5",
-          title: "إعداد أسئلة للمناقشة والتقييم",
-          subtitle: "أسئلة تفتح حوار حقيقي مع البنات، وأسئلة مراجعة ومسابقات ممتعة",
-          prompts: [
-            {
-              badge: "يُستخدم في Claude أو ChatGPT",
-              title: "أسئلة نقاش عميقة تفتح الحوار مع البنات",
-              desc: "أسئلة ملهاش إجابة (آه أو لأ) تخلي البنات يتكلموا ويعبّروا عن رأيهم بصراحة.",
-              text: "اكتب لي 5 أسئلة نقاش مفتوحة وعميقة (إجابتها ليست بنعم أو لا) تناسب بنات مرحلة [اكتبي: إعدادي أو ثانوي] حول موضوع: [اكتبي موضوع الدرس هنا]، تتدرج من سؤال سهل لكسر الصمت إلى سؤال يساعدهن على ربط الدرس بحياتهن اليومية."
-            },
-            {
-              badge: "آمن 100% — من نقاط تحضيرك فقط",
-              title: "تجهيز مسابقة وأسئلة تقييم ومراجعة آخر الاجتماع",
-              desc: "تحوّل نقاط الدرس اللي حضرتيه إلى مسابقة سريعة (صح وغلط + اختيارات) بالإجابات.",
-              text: "من خلال النقاط التالية فقط (وبدون إضافة أي معلومات خارجية)، اكتب لي 6 أسئلة مراجعة وتقييم مشوّقة (3 صح وخطأ + 3 اختيارات) مع الإجابات الصحيحة في النهاية لبنات مرحلة [اكتبي: إعدادي أو ثانوي]. النقاط هي: [اكتبي نقاط الدرس هنا]"
-            }
-          ]
-        },
-        {
-          step: "6",
-          title: "اقتراح وسيلة إيضاح، مخطط عرض، صور وفيديوهات",
-          subtitle: "أفكار وسائل ملموسة، شرائح باوربوينت، تصميم صور، وفيديوهات من نص درسك",
-          prompts: [
-            {
-              badge: "يُستخدم في ChatGPT أو Claude أو Gamma",
-              title: "اقتراح وسيلة إيضاح + مخطط عرض (شرائح باوربوينت)",
-              desc: "يدّيكي فكرة وسيلة إيضاح ملموسة + تقسيمة جاهزة لشرائح العرض (تقدري تاخديها على Gamma أو PowerPoint).",
-              text: "لدرس عن [اكتبي موضوع الدرس هنا] لبنات مرحلة [اكتبي: إعدادي أو ثانوي]، بناءً على النقاط التالية فقط: [اكتبي نقاط درسك هنا]. أريد منك: (1) فكرتين لوسيلة إيضاح ملموسة وبسيطة تُعرض أمام البنات لتثبيت الفكرة، (2) مخطط عرض من 6 شرائح باوربوينت (العنوان والنقاط المختصرة لكل شريحة فقط بدون حشو كلام)."
-            },
-            {
-              badge: "🎨 يُستخدم في نانو بانانا (داخل Gemini)",
-              title: "تصميم صورة أو وسيلة إيضاح للدرس",
-              desc: "انسخيه داخل Gemini ليرسم لك صورة معبّرة وراقية للدرس أو لجروب الاجتماع.",
-              text: "صمّم لي صورة دافئة وواضحة ومناسبة لاجتماع بنات إعدادي وثانوي، ألوانها هادئة ومريحة، تعبّر عن [اكتبي الفكرة أو المشهد هنا]، بدون كتابة أي نصوص أو حروف عشوائية داخل الصورة، بأسلوب فني بسيط وراقٍ."
-            },
-            {
-              badge: "🎬 يُستخدم في ChatGPT أو Claude أو Gemini",
-              title: "تحويل نص الدرس إلى سيناريو فيديو قصير (ادّيله النص بس)",
-              desc: "تحطي تحته ملخص درسك فيرتّبلك الفيديو مشهد بمشهد: تقولي إيه بالصوت وتعرضي إيه على الشاشة.",
-              text: "سأرسل لك الآن نصاً من تحضير درس كنسي أرثوذكسي. التزم بهذا النص فقط ولا تضف أي معلومات دينية أو تفاسير من عندك، وحوّله لي إلى سيناريو فيديو قصير شيّق مدته دقيقة واحدة يناسب بنات مرحلة [اكتبي: إعدادي أو ثانوي]، مقسّماً إلى 4 أو 5 مشاهد؛ في كل مشهد اكتب لي: (1) الكلام الذي سيُقال بالتعليق الصوتي بأسلوب دافئ وبسيط، (2) وصف الصورة أو المشهد الذي سيظهر على الشاشة، (3) جملة قصيرة تُكتب على الفيديو. النص هو: [انسخي نص الدرس هنا]"
-            },
-            {
-              badge: "🎥 تجهيز أمر فيديو لأداة Hailuo AI",
-              title: "تحويل مشهد مكتوب بالعربي إلى أمر فيديو متحرك جاهز",
-              desc: "ادّي النص بالعربي لـ Gemini أو ChatGPT، هيدّيكي أمر إنجليزي دقيق جاهز للصق في Hailuo AI ومعاه ترجمته للمراجعة.",
-              text: "أريد عمل مقطع فيديو قصير متحرك وهادئ ومناسب لاجتماع كنسي لبنات إعدادي وثانوي يعبر عن الفكرة التالية بدون أي مشاهد غير لائقة وبدون كتابة حروف داخل الفيديو. اكتب لي وصفاً بصرياً سينمائياً قصيراً ودافئاً باللغة الإنجليزية جاهزاً للنسخ واللصق مباشرة في أداة توليد الفيديو (مثل Hailuo AI)، مع ترجمته بالعربية أسفله لأراجعه قبل الاستخدام. الفكرة أو النص هو: [اكتبي المشهد أو النص بالعربي هنا]"
-            }
-          ]
-        },
-        {
-          step: "★",
-          title: "أوامر إضافية للخدمة (NotebookLM والافتقاد)",
-          subtitle: "تلخيص ملفات التحضير المعتمدة بدون تأليف، وصياغة رسائل افتقاد دافئة",
-          prompts: [
-            {
-              badge: "🎧 يُستخدم داخل NotebookLM بعد رفع ملف التحضير",
-              title: "تلخيص الدرس وتجهيز نقاط الشرح من ملفك المعتمد فقط",
-              desc: "بعد ما ترفعي ملف الـ PDF أو التحضير الأرثوذكسي على NotebookLM، انسخي الأمر ده.",
-              text: "من خلال الملفات المرفوعة فقط (وبدون أي معلومات من خارجها)، لخّص لي هذا الدرس في: (1) الفكرة الرئيسية للدرس في سطرين، (2) خمس نقاط واضحة ومرتبة للشرح لبنات مرحلة [اكتبي: إعدادي أو ثانوي]، (3) ثلاث أسئلة للنقاش المفتوح داخل الاجتماع، (4) تطبيق عملي بسيط للأسبوع."
-            },
-            {
-              badge: "💌 يُستخدم في Claude أو ChatGPT أو Gemini",
-              title: "كتابة رسالة افتقاد وتشجيع لطيفة للبنات",
-              desc: "لصياغة رسالة رقيقة للمخدومات الغائبات أو للتهنئة بالأعياد والمناسبات.",
-              text: "اكتب لي رسالة افتقاد قصيرة ودافئة باللغة العربية البسيطة لخادمة تطمئن على مخدومة في مرحلة [اكتبي: إعدادي أو ثانوي] تغيّبت عن الاجتماع الأسبوع الماضي، بأسلوب محب وبسيط بدون عتاب وبدون إطالة."
-            }
-          ]
-        }
-      ],
-
-      // 8. روابط أرشيف التحضير والوسائل (جاهزة ومربوطة بلينكاتكم)
-      archive: {
-        uploadTitle: "📤 شاركي تحضيرك أو وسيلتك مع إخوتك الخادمات",
-        uploadDesc: "اضغطي هنا لرفع صورة تحضيرك أو ملف الوسيلة في 3 خطوات بسيطة (ستُراجع وتُحفظ في أرشيف الخدمة باسمك).",
-        uploadUrl: "https://forms.gle/Lo3N1xRmirVvpgHp7",
-        uploadBtn: "ارفعي تحضيرك أو وسيلتك الآن",
-
-        browseTitle: "📂 تصفح أرشيف تحضيرات ووسائل الخدمة",
-        browseDesc: "مجلد منظم حسب المراحل (للقراءة والتحميل فقط) للاستفادة من خبرات ووسائل الخدمة.",
-        browseUrl: "https://drive.google.com/drive/folders/1GiWhuEG9aXVPSdJZZZxg7wiJa9ZpOc3y?usp=sharing",
-        browseBtn: "افتحي أرشيف الخدمة"
       }
     };
 
     /* =====================================================================
        بناء محتوى الصفحة تلقائياً من SITE_DATA
        ===================================================================== */
-    function renderToolCards(toolsArray) {
-      return toolsArray.map(tool => `
-        <div class="item-card ${tool.highlight ? "highlight-card" : ""}">
-          <span class="tip-badge ${tool.highlight ? "safe-badge" : ""}">${tool.badge}</span>
-          <h3>${tool.title}</h3>
-          ${tool.explain
-            ? `<div class="tool-explain"><strong>💡 يعني إيه وبيعمل إيه؟</strong><br/>${tool.explain}</div>`
-            : `<p>${tool.desc}</p>`
-          }
-          <div class="btn-row">
-            <a class="${tool.btnStyle}" href="${tool.url}" target="_blank" rel="noopener">🚀 ${tool.btnText}</a>
-          </div>
-        </div>
-      `).join("");
-    }
-
     function renderAdminToolCard(tool, explainTitle, mainBtnLabel) {
       return `
         <div class="item-card highlight-card">
@@ -1352,35 +791,6 @@
           </div>
         </div>
       `;
-    }
-
-    function renderPromptSections() {
-      const container = document.getElementById("prompt-sections-container");
-      container.innerHTML = SITE_DATA.promptSections.map((sec, secIdx) => `
-        <details class="prompt-accordion" ${sec.openByDefault ? "open" : ""}>
-          <summary>
-            <div class="acc-num">${sec.step}</div>
-            <div class="acc-header-text">
-              <div class="acc-title">${sec.title}</div>
-              <div class="acc-meta">${sec.subtitle}</div>
-            </div>
-            <span class="acc-toggle">${sec.prompts.length} أوامر ⌄</span>
-          </summary>
-          <div class="acc-body">
-            ${sec.prompts.map((p, pIdx) => `
-              <div class="prompt-inner-card">
-                <span class="tip-badge">${p.badge}</span>
-                <h4>${p.title}</h4>
-                <p>${p.desc}</p>
-                <div class="prompt-text">${p.text}</div>
-                <button class="btn-copy" type="button" onclick="copySectionPrompt(${secIdx}, ${pIdx}, this)">
-                  📋 انسخ هذا الأمر بضغطة واحدة
-                </button>
-              </div>
-            `).join("")}
-          </div>
-        </details>
-      `).join("");
     }
 
     function renderContent() {
@@ -1442,31 +852,6 @@
         "💡 يعني إيه Google Calendar؟",
         "📅 افتحي Google Calendar الآن بضغطة واحدة"
       );
-
-      // 3. أدوات الذكاء الاصطناعي المجانية + أقسام البرومبتات
-      document.getElementById("ai-chat-tools").innerHTML = renderToolCards(SITE_DATA.aiChatTools);
-      document.getElementById("ai-study-tools").innerHTML = renderToolCards(SITE_DATA.aiStudyTools);
-      document.getElementById("ai-media-tools").innerHTML = renderToolCards(SITE_DATA.aiMediaTools);
-      renderPromptSections();
-
-      // 4. أرشيف التحضير
-      const ar = SITE_DATA.archive;
-      document.getElementById("archive-actions").innerHTML = `
-        <div class="item-card">
-          <h3>${ar.uploadTitle}</h3>
-          <p>${ar.uploadDesc}</p>
-          <div class="btn-row">
-            <a class="btn-primary" href="${ar.uploadUrl}" target="_blank" rel="noopener">⬆️ ${ar.uploadBtn}</a>
-          </div>
-        </div>
-        <div class="item-card">
-          <h3>${ar.browseTitle}</h3>
-          <p>${ar.browseDesc}</p>
-          <div class="btn-row">
-            <a class="btn-gold" href="${ar.browseUrl}" target="_blank" rel="noopener">📂 ${ar.browseBtn}</a>
-          </div>
-        </div>
-      `;
     }
 
     /* =====================================================================
@@ -1497,46 +882,6 @@
       const viewId = (event.state && event.state.view) ? event.state.view : "view-home";
       showView(viewId);
     });
-
-    /* =====================================================================
-       نسخ البرومبت مع دعم الموبايلات القديمة وتأكيد بصري واضح
-       ===================================================================== */
-    function copySectionPrompt(secIdx, promptIdx, btnElement) {
-      const text = SITE_DATA.promptSections[secIdx].prompts[promptIdx].text;
-
-      function markCopied() {
-        const originalText = "📋 انسخ هذا الأمر بضغطة واحدة";
-        btnElement.classList.add("copied");
-        btnElement.textContent = "✓ تم النسخ بنجاح — افتحي الأداة واعملي لصق";
-        setTimeout(() => {
-          btnElement.classList.remove("copied");
-          btnElement.textContent = originalText;
-        }, 3000);
-      }
-
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(markCopied).catch(() => fallbackCopy(text, markCopied));
-      } else {
-        fallbackCopy(text, markCopied);
-      }
-    }
-
-    function fallbackCopy(text, callback) {
-      const area = document.createElement("textarea");
-      area.value = text;
-      area.style.position = "fixed";
-      area.style.opacity = "0";
-      document.body.appendChild(area);
-      area.focus();
-      area.select();
-      try {
-        document.execCommand("copy");
-        callback();
-      } catch (err) {
-        alert("اضغطي مطولاً على النص لنسخه.");
-      }
-      document.body.removeChild(area);
-    }
 
     /* =====================================================================
        التحكم في حجم الخط لكبار السن
